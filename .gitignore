@@ -1,0 +1,19 @@
+# Secrets
+.env
+*.env
+
+# Environment
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Data and audio (never in Git)
+data/
+*.wav
+*.mp3
+
+# Editor
+.vscode/
